@@ -13,7 +13,7 @@ public class rock_paper_scissor {
             System.out.println("WELCOME TO THE BROSKI ROCK,PAPER,SCISSORS✊✋✌️");
             System.out.println("***********************************");
 
-            // Ask FIRST, then input
+           
             System.out.println("1. Rock, 2. Paper or 3. Scissors? (choose 1-3): ");
             int player = scanner.nextInt();
 
@@ -37,7 +37,7 @@ public class rock_paper_scissor {
             System.out.println("Computer thinking...\n");
             System.out.println("Computer chose: " + randomChoices);
 
-            // Compare (FIXED: using .equals())
+          
             if(answer.equals(randomChoices)){
                 System.out.println("Draw");
             }
@@ -66,7 +66,7 @@ public class rock_paper_scissor {
                 }
             }
 
-            // FIX: clear buffer before nextLine()
+          
             scanner.nextLine();
 
             System.out.println("Want to play again? (y/n)");
